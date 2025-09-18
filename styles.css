@@ -1,0 +1,51 @@
+/* Estilos personalizados para la web de remodelaciones y construcción */
+body {
+    background-color: #23262a;
+    color: #fff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #23262a;
+}
+
+.navbar-brand img {
+    height: 48px;
+}
+
+.floating-btn {
+    position: fixed;
+    right: 24px;
+    z-index: 1050;
+    border-radius: 50%;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: background 0.2s;
+}
+
+.floating-btn.call {
+    bottom: 96px;
+    background: linear-gradient(135deg, #bfa14a 60%, #23262a 100%);
+}
+
+.floating-btn.quote {
+    bottom: 24px;
+    background: linear-gradient(135deg, #23262a 60%, #bfa14a 100%);
+}
+
+@media (max-width: 768px) {
+    .navbar-brand img {
+        height: 36px;
+    }
+    .floating-btn {
+        width: 48px;
+        height: 48px;
+        font-size: 1.2rem;
+    }
+}
